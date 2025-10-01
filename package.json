@@ -1,0 +1,69 @@
+{
+    "name": "cafe-bliss",
+    "version": "1.0.0",
+    "description": "🧋 เว็บไซต์จองแก้วเครื่องดื่มสำหรับงานอีเวนต์ - Modern Coffee Shop Website with Event Cup Booking System",
+    "main": "index.html",
+    "scripts": {
+      "start": "live-server --port=3000",
+      "dev": "live-server --port=3000 --watch=.",
+      "build": "npm run minify-css && npm run minify-js",
+      "minify-css": "cleancss -o dist/styles.min.css styles.css",
+      "minify-js": "uglifyjs script.js -o dist/script.min.js",
+      "deploy": "gh-pages -d .",
+      "lint": "eslint script.js",
+      "format": "prettier --write *.html *.css *.js",
+      "test": "echo \"No tests specified\" && exit 0"
+    },
+    "keywords": [
+      "coffee-shop",
+      "cafe",
+      "event-booking",
+      "drink-ordering",
+      "responsive-website",
+      "html5",
+      "css3",
+      "javascript",
+      "bootstrap",
+      "modern-ui",
+      "thai-website",
+      "event-management",
+      "food-beverage",
+      "catering"
+    ],
+    "author": {
+      "name": "Café Bliss Team",
+      "email": "info@cafebliss.com",
+      "url": "https://github.com/username/cafe-bliss"
+    },
+    "license": "MIT",
+    "homepage": "https://username.github.io/cafe-bliss",
+    "repository": {
+      "type": "git",
+      "url": "https://github.com/username/cafe-bliss.git"
+    },
+    "bugs": {
+      "url": "https://github.com/username/cafe-bliss/issues",
+      "email": "support@cafebliss.com"
+    },
+    "devDependencies": {
+      "live-server": "^1.2.2",
+      "gh-pages": "^6.0.0",
+      "clean-css-cli": "^5.6.2",
+      "uglify-js": "^3.17.4",
+      "eslint": "^8.56.0",
+      "prettier": "^3.1.1"
+    },
+    "browserslist": [
+      "> 1%",
+      "last 2 versions",
+      "not dead",
+      "not ie <= 11"
+    ],
+    "engines": {
+      "node": ">=14.0.0",
+      "npm": ">=6.0.0"
+    },
+    "config": {
+      "port": 3000
+    }
+  }
